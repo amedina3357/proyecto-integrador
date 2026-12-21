@@ -11,7 +11,10 @@ Una o dos frases, en el lenguaje de quien lo pidió.
 
 | Pregunta | Decisión | Quién decidió |
 |---|---|---|
-| … | … | … |
+| … | … | Usuario |
+| … | … | Claude (confirmar) |
+
+En «Quién decidió» van solo dos valores: **Usuario** (la persona lo respondió) o **Claude (confirmar)** (nadie lo respondió y Claude propuso algo que falta revisar). Antes de aprobar la especificación, cada fila «Claude (confirmar)» se acepta (pasa a «Usuario») o se cambia.
 
 ## Criterios de aceptación
 
